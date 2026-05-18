@@ -1,0 +1,156 @@
+[
+  {
+    "question_number": 1,
+    "question": "Where should you go to find an\nasteroid?",
+    "options": {
+      "a": "the sun",
+      "b": "space",
+      "c": "your kitchen",
+      "d": "a mountain"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_number": 2,
+    "question": "Which of the following things can\nyou clone?",
+    "options": {
+      "a": "your friend",
+      "b": "a book",
+      "c": "a spaceship",
+      "d": "a radio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_number": 3,
+    "question": "In which of the following places\ncan you find an engine?",
+    "options": {
+      "a": "in a magazine",
+      "b": "in a zoo",
+      "c": "in your ear",
+      "d": "in a car"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "question_number": 4,
+    "question": "Which of the following animals is\nextinct?",
+    "options": {
+      "a": "dinosaurs",
+      "b": "elephants",
+      "c": "mice",
+      "d": "bats"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_number": 5,
+    "question": "Which of theses adjectives best\ndescribes the word ‘fossil’?",
+    "options": {
+      "a": "old",
+      "b": "intelligent",
+      "c": "dangerous",
+      "d": "electric"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_number": 6,
+    "question": "You can find books in a library.\nWhat can you find in a galaxy?",
+    "options": {
+      "a": "food",
+      "b": "animals",
+      "c": "telescopes",
+      "d": "stars"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "question_number": 7,
+    "question": "Biology is the study of life. What is\ngeology?",
+    "options": {
+      "a": "the study of people",
+      "b": "the study of time",
+      "c": "the study of the earth",
+      "d": "the study of fish"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_number": 8,
+    "question": "In which of the following places can\nyou find gravity?",
+    "options": {
+      "a": "the sun",
+      "b": "the moon",
+      "c": "the earth",
+      "d": "all of the above"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "question_number": 9,
+    "question": "What will you probably look at with\na microscope?",
+    "options": {
+      "a": "an ant",
+      "b": "an elephant",
+      "c": "a planet",
+      "d": "your feet"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_number": 10,
+    "question": "Which of the following things\norbits the earth?",
+    "options": {
+      "a": "stars",
+      "b": "the sun",
+      "c": "the moon",
+      "d": "mountains"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_number": 11,
+    "question": "An apple is a kind of fruit. A robot\nis a kind of ….",
+    "options": {
+      "a": "book",
+      "b": "machine",
+      "c": "plant",
+      "d": "animal"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_number": 12,
+    "question": "In which of the following places can\nyou find a satellite?",
+    "options": {
+      "a": "in space",
+      "b": "in a living room",
+      "c": "inside a computer",
+      "d": "in your brain"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_number": 13,
+    "question": "What can you find at the center of\nthe solar system?",
+    "options": {
+      "a": "stars",
+      "b": "the sun",
+      "c": "the earth",
+      "d": "the moon"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_number": 14,
+    "question": "Which place can you travel to if you\nget on a submarine?",
+    "options": {
+      "a": "to the moon",
+      "b": "deep in the ocean",
+      "c": "a library",
+      "d": "inside a volcano"
+    },
+    "correct_answer": "B"
+  }
+]
